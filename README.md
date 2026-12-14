@@ -73,7 +73,7 @@ AWS EC2 Instance (Ubuntu 24.04)
 
 ## Project Files
 
-``` text
+```text
 terraform-docker-project/
 ├── main.tf
 ├── README.md
@@ -86,13 +86,10 @@ terraform-docker-project/
     ├── 05-terraform-validation.png
     ├── 06-terraform-plan.png
     ├── 07-terraform-apply.png
-    ├── 08-docker-container-running.png
-    ├── 09-nginx-browser.png
-    ├── 10-terraform-state.png
-    ├── 11-terraform-destroy.png
-    └── 12-final-verification.png
+    ├── 08-nginx-browser.png
+    ├── 09-terraform-state.png
+    └── 10-terraform-destroy.png
 ```
-
 The screenshots folder contains execution evidence from the
 implementation. The filenames above describe the evidence captured at
 each stage.
